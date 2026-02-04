@@ -1,0 +1,48 @@
+body {
+  background:#111;
+  color:white;
+  text-align:center;
+  font-family:Arial;
+}
+
+button, select, input {
+  padding:8px;
+  font-size:16px;
+  margin:5px;
+}
+
+.wheel-container {
+  position: relative;
+  width: 260px;
+  height: 260px;
+  margin: 30px auto;
+}
+
+#wheel {
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 8px solid white;
+  transition: transform 3s ease-out;
+  background: conic-gradient(
+    #ff4444 0deg 36deg,
+    #4444ff 36deg 72deg,
+    #44ff44 72deg 108deg,
+    #ffaa00 108deg 144deg,
+    #aa44ff 144deg 180deg,
+    #ff66aa 180deg 216deg,
+    #66ffff 216deg 252deg,
+    #aaaaaa 252deg 288deg,
+    #66ff66 288deg 324deg,
+    #ff6666 324deg 360deg
+  );
+}
+
+.pointer {
+  position:absolute;
+  top:-18px;
+  left:50%;
+  transform:translateX(-50%);
+  font-size:26px;
+  color:yellow;
+}

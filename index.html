@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Wheel Spin Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>🎡 Wheel Spin Game</h2>
+<p>Coins: <span id="coins">100</span></p>
+
+<!-- ADMIN BUTTON (HIDDEN CONTROL) -->
+<button onclick="openAdmin()">⚙ Admin</button>
+
+<div id="adminPanel" style="display:none;">
+  <h3>Admin Control</h3>
+  <input type="password" id="adminPass" placeholder="Password">
+  <br><br>
+  <select id="adminResult">
+    <option value="0">0</option>
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+    <option value="6">6</option>
+    <option value="7">7</option>
+    <option value="8">8</option>
+    <option value="9">9</option>
+  </select>
+</div>
+
+<hr>
+
+<!-- WHEEL -->
+<div class="wheel-container">
+  <div id="wheel"></div>
+  <div class="pointer">▲</div>
+</div>
+
+<br>
+
+<!-- USER BET -->
+<select id="userBet">
+  <option value="0">Bet 0</option>
+  <option value="1">Bet 1</option>
+  <option value="2">Bet 2</option>
+  <option value="3">Bet 3</option>
+  <option value="4">Bet 4</option>
+  <option value="5">Bet 5</option>
+  <option value="6">Bet 6</option>
+  <option value="7">Bet 7</option>
+  <option value="8">Bet 8</option>
+  <option value="9">Bet 9</option>
+</select>
+
+<br><br>
+<button onclick="spin()">SPIN</button>
+
+<p id="result"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
